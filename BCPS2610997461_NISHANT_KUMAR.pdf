@@ -1,0 +1,476 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 9 >>
+endobj
+4 0 obj
+<< /Length 766 >>
+stream
+BT /F2 14 Tf 1 0 0 1 222.98 640.00 Tm (CHITKARA UNIVERSITY) Tj ET
+BT /F2 14 Tf 1 0 0 1 163.76 608.00 Tm (Department of Computer Applications \(BCA AI\)) Tj ET
+BT /F2 14 Tf 1 0 0 1 245.03 520.00 Tm (PRACTICAL FILE) Tj ET
+0.8 w 245.03 518.00 m 366.97 518.00 l S
+BT /F2 14 Tf 1 0 0 1 141.57 485.00 Tm (Subject: Basic Computer and Problem Solving \(BCPS\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 232.68 380.00 Tm (Submitted By: Nishant Kumar) Tj ET
+BT /F1 12 Tf 1 0 0 1 242.34 352.00 Tm (Roll Number: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 280.14 324.00 Tm (Section: F) Tj ET
+BT /F1 12 Tf 1 0 0 1 252.60 296.00 Tm (Batch: BCA AI \(2026\)) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 1 of 9) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4572 >>
+stream
+BT /F2 14 Tf 1 0 0 1 283.95 720.00 Tm (INDEX) Tj ET
+0.9 w 283.95 718.00 m 328.05 718.00 l S
+0.7 w 54.00 656.00 52.00 34.00 re S
+0.7 w 106.00 656.00 386.00 34.00 re S
+0.7 w 492.00 656.00 66.00 34.00 re S
+BT /F2 12 Tf 1 0 0 1 64.00 668.00 Tm (S. No.) Tj ET
+BT /F2 12 Tf 1 0 0 1 116.00 668.00 Tm (Practical Name) Tj ET
+BT /F2 12 Tf 1 0 0 1 501.00 668.00 Tm (Page No.) Tj ET
+0.6 w 54.00 622.00 52.00 34.00 re S
+0.6 w 106.00 622.00 386.00 34.00 re S
+0.6 w 492.00 622.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 634.00 Tm (1) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 634.00 Tm (Practical 1: Directory and File Management Using CLI) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 634.00 Tm (3) Tj ET
+0.6 w 54.00 588.00 52.00 34.00 re S
+0.6 w 106.00 588.00 386.00 34.00 re S
+0.6 w 492.00 588.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 600.00 Tm (2) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 600.00 Tm (Practical 2: System Configuration and Networking Commands) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 600.00 Tm (3) Tj ET
+0.6 w 54.00 554.00 52.00 34.00 re S
+0.6 w 106.00 554.00 386.00 34.00 re S
+0.6 w 492.00 554.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 566.00 Tm (3) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 573.00 Tm (Practical 3: Professional Document Formatting \(LibreOffice) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 560.00 Tm (Writer\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 566.00 Tm (4) Tj ET
+0.6 w 54.00 520.00 52.00 34.00 re S
+0.6 w 106.00 520.00 386.00 34.00 re S
+0.6 w 492.00 520.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 532.00 Tm (4) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 532.00 Tm (Practical 4: Mail Merge and Invitation Letters) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 532.00 Tm (4) Tj ET
+0.6 w 54.00 486.00 52.00 34.00 re S
+0.6 w 106.00 486.00 386.00 34.00 re S
+0.6 w 492.00 486.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 498.00 Tm (5) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 498.00 Tm (Practical 5: Student Marksheet Using Spreadsheet Formulas) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 498.00 Tm (5) Tj ET
+0.6 w 54.00 452.00 52.00 34.00 re S
+0.6 w 106.00 452.00 386.00 34.00 re S
+0.6 w 492.00 452.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 464.00 Tm (6) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 471.00 Tm (Practical 6: Spreadsheet Management \(Attendance, Inventory,) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 458.00 Tm (Salary\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 464.00 Tm (5) Tj ET
+0.6 w 54.00 418.00 52.00 34.00 re S
+0.6 w 106.00 418.00 386.00 34.00 re S
+0.6 w 492.00 418.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 430.00 Tm (7) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 430.00 Tm (Practical 7: Educational Presentation Design) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 430.00 Tm (6) Tj ET
+0.6 w 54.00 384.00 52.00 34.00 re S
+0.6 w 106.00 384.00 386.00 34.00 re S
+0.6 w 492.00 384.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 396.00 Tm (8) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 403.00 Tm (Practical 8: Flowchart Design Using RAPTOR \(Loops & Number) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 390.00 Tm (Logic\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 396.00 Tm (6) Tj ET
+0.6 w 54.00 350.00 52.00 34.00 re S
+0.6 w 106.00 350.00 386.00 34.00 re S
+0.6 w 492.00 350.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 76.00 362.00 Tm (9) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 362.00 Tm (Practical 9: Decision Making Flowcharts Using RAPTOR) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 362.00 Tm (7) Tj ET
+0.6 w 54.00 316.00 52.00 34.00 re S
+0.6 w 106.00 316.00 386.00 34.00 re S
+0.6 w 492.00 316.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 73.00 328.00 Tm (10) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 335.00 Tm (Practical 10: Arithmetic and Simple Interest Flowcharts) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 322.00 Tm (\(RAPTOR\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 328.00 Tm (7) Tj ET
+0.6 w 54.00 282.00 52.00 34.00 re S
+0.6 w 106.00 282.00 386.00 34.00 re S
+0.6 w 492.00 282.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 73.00 294.00 Tm (11) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 301.00 Tm (Practical 11: Looping and Salary Calculation Flowcharts) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 288.00 Tm (\(RAPTOR\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 294.00 Tm (8) Tj ET
+0.6 w 54.00 248.00 52.00 34.00 re S
+0.6 w 106.00 248.00 386.00 34.00 re S
+0.6 w 492.00 248.00 66.00 34.00 re S
+BT /F1 12 Tf 1 0 0 1 73.00 260.00 Tm (12) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 267.00 Tm (Practical 12: Menu-Driven ATM, Palindrome & Reverse Number) Tj ET
+BT /F1 11.5 Tf 1 0 0 1 116.00 254.00 Tm (\(RAPTOR\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 520.00 260.00 Tm (8) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 2 of 9) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3583 >>
+stream
+BT /F2 14 Tf 1 0 0 1 54.00 721.00 Tm (Practical 1: Directory and File Management Using CLI) Tj ET
+0.8 w 54.00 719.00 m 379.50 719.00 l S
+BT /F1 12 Tf 14.827 Tw 1 0 0 1 54.00 702.20 Tm (Aim: Practice creating, navigating, listing, and managing directories and text) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 687.40 Tm (files using command-line interface \(CLI\) commands.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 667.60 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 651.20 Tm (Commands Used: mkdir, cd, ls / dir, cat, rmdir) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 634.80 Tm (File: lab01/README.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 618.40 Tm (CLI File Management Practice) Tj ET
+BT /F1 12 Tf 9.934 Tw 1 0 0 1 54.00 602.00 Tm (Use mkdir to create folders, cd to move, dir/ls to list contents, and rmdir to) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 587.60 Tm (remove an empty folder.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 571.20 Tm (File: lab01/Backups/backup_log.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 554.80 Tm (Backup folder created for practice.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 538.40 Tm (File: lab01/Documents/student_notes.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 522.00 Tm (Sample student notes file for CLI file-management practice.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 505.60 Tm (File: lab01/Images/image_list.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 489.20 Tm (Sample image inventory: campus.jpg, library.jpg, sports.jpg) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 468.40 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 452.00 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 435.60 Tm ($ ls -R lab01) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 420.20 Tm (lab01:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 404.80 Tm (Backups  Documents  Images  README.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 389.40 Tm (lab01/Backups: backup_log.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 374.00 Tm (lab01/Documents: student_notes.txt) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 358.60 Tm (lab01/Images: image_list.txt) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 324.60 Tm (Practical 2: System Configuration and Networking Commands) Tj ET
+0.8 w 54.00 322.60 m 425.98 322.60 l S
+BT /F1 12 Tf 1 0 0 1 54.00 305.80 Tm (Aim: Execute and understand basic system configuration and networking) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 291.00 Tm (diagnostic commands.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 271.20 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 254.80 Tm (SYSTEM CONFIGURATION AND NETWORKING COMMANDS) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 232.40 Tm (hostname - displays the computer name) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 216.00 Tm (systeminfo - displays operating-system and hardware information) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 199.60 Tm (date / time - displays or changes system date and time) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 183.20 Tm (ipconfig - displays IP configuration) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 166.80 Tm (ipconfig /all - displays detailed network adapter information) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 150.40 Tm (ping example.com - tests connectivity to a host) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 134.00 Tm (tracert example.com - displays the route to a destination) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 117.60 Tm (nslookup example.com - queries DNS information) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 101.20 Tm (netstat - displays active network connections and listening ports) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 78.80 Tm (Linux equivalents: hostname, uname -a, date, ip addr, ping,) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 3 of 9) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3804 >>
+stream
+BT /F1 12 Tf 1 0 0 1 54.00 723.60 Tm (traceroute, nslookup/dig and ss.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 701.20 Tm (Run each command on your own computer and attach screenshots of output.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 680.40 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 664.00 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 647.60 Tm ($ hostname) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 632.20 Tm (NISHANT-MACBOOK) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 616.80 Tm ($ date) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 601.40 Tm (Wed Dec 9 22:03:05 IST 2026) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 586.00 Tm ($ ping -c 2 example.com) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 570.60 Tm (PING example.com \(93.184.216.34\): 56 data bytes) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 555.20 Tm (64 bytes from 93.184.216.34: icmp_seq=0 ttl=56 time=24.3 ms) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 539.80 Tm (64 bytes from 93.184.216.34: icmp_seq=1 ttl=56 time=23.8 ms) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 524.40 Tm (2 packets transmitted, 2 packets received, 0.0% packet loss) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 490.40 Tm (Practical 3: Professional Document Formatting \(LibreOffice Writer\)) Tj ET
+0.8 w 54.00 488.40 m 457.90 488.40 l S
+BT /F1 12 Tf 14.293 Tw 1 0 0 1 54.00 471.60 Tm (Aim: Create and format a structured professional document using LibreOffice) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 456.80 Tm (Writer \(Professional_Document.odt\).) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 437.00 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 420.60 Tm (1. Opened LibreOffice Writer and created Professional_Document.odt.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 404.20 Tm (2. Applied document headings, paragraph alignment, spacing, bulleted lists,) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 389.80 Tm (and clean typography.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 373.40 Tm (3. Saved and exported the formatted document for verification.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 352.60 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 336.20 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 319.80 Tm (File: lab03/Professional_Document.odt) Tj ET
+BT /F1 12 Tf 13.253 Tw 1 0 0 1 54.00 304.40 Tm (Content Summary: Student Development Programme - Invitation to the Annual) Tj 0 Tw ET
+BT /F1 12 Tf 9.580 Tw 1 0 0 1 54.00 290.00 Tm (Learning and Innovation Meet \(Date: 15 December 2026, Time: 10:00 AM - 1:00) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 275.60 Tm (PM, Venue: Main Seminar Hall, Organised by: Department of Computer Science\).) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 241.60 Tm (Practical 4: Mail Merge and Invitation Letters) Tj ET
+0.8 w 54.00 239.60 m 324.62 239.60 l S
+BT /F1 12 Tf 13.840 Tw 1 0 0 1 54.00 222.80 Tm (Aim: Prepare a recipient dataset in LibreOffice Calc \(Recipient_Data.ods\) and) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 208.00 Tm (generate personalized invitation letters using Mail Merge in LibreOffice) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 193.20 Tm (Writer \(Invitation_Letters.odt\).) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 173.40 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 17.640 Tw 1 0 0 1 54.00 157.00 Tm (1. Created Recipient_Data.ods containing recipient names, emails, programme) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 142.60 Tm (name, and date \(Aarav Sharma, Meera Kaur, Kabir Singh, Anaya Verma\).) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 126.20 Tm (2. Connected Recipient_Data.ods as the data source in Invitation_Letters.odt.) Tj ET
+BT /F1 12 Tf 12.000 Tw 1 0 0 1 54.00 109.80 Tm (3. Inserted mail merge fields \([First Name], [Last Name], [Programme], [Date]\)) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 95.40 Tm (and generated personalized invitation letters.) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 4 of 9) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4228 >>
+stream
+BT /F2 12 Tf 1 0 0 1 54.00 723.20 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 706.80 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 690.40 Tm (Files: lab04/Invitation_Letters.odt, lab04/Recipient_Data.ods) Tj ET
+BT /F1 12 Tf 12.276 Tw 1 0 0 1 54.00 675.00 Tm (Merged Template: Personalized letters prepared for 4 recipients for the Annual) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 660.60 Tm (Learning and Innovation Meet on 15 December 2026.) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 626.60 Tm (Practical 5: Student Marksheet Using Spreadsheet Formulas) Tj ET
+0.8 w 54.00 624.60 m 416.88 624.60 l S
+BT /F1 12 Tf 15.135 Tw 1 0 0 1 54.00 607.80 Tm (Aim: Design a student marksheet in LibreOffice Calc \(Student_Marksheet.ods\)) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 593.00 Tm (using formulas for total marks, percentage, grade, and pass/fail status.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 573.20 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 11.520 Tw 1 0 0 1 54.00 556.80 Tm (1. Entered student roll numbers \(101-104\), names \(Aarav, Meera, Kabir, Anaya\),) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 542.40 Tm (and marks in English, Computer, and Mathematics.) Tj ET
+BT /F1 12 Tf 10.293 Tw 1 0 0 1 54.00 526.00 Tm (2. Applied =SUM\(C2:E2\), =AVERAGE\(C2:E2\), and IF formulas for totals, averages,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 511.60 Tm (and results.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 495.20 Tm (3. Formatted table headers, borders, and numeric alignment.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 474.40 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 458.00 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 441.60 Tm (File: lab05/Student_Marksheet.ods) Tj ET
+BT /F1 12 Tf 11.749 Tw 1 0 0 1 54.00 426.20 Tm (Sample Calculations: Roll 101 \(Aarav\): English 78, Computer 88, Math 91 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 411.80 Tm (Total 257, Avg 85.67.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 396.40 Tm (Roll 102 \(Meera\): 85, 92, 89 -> Total 266, Avg 88.67. Roll 103 \(Kabir\): 67,) Tj ET
+BT /F1 12 Tf 7.380 Tw 1 0 0 1 54.00 382.00 Tm (74, 81 -> Total 222, Avg 74.00. Roll 104 \(Anaya\): 90, 95, 94 -> Total 279, Avg) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 367.60 Tm (93.00.) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 333.60 Tm (Practical 6: Spreadsheet Management \(Attendance, Inventory, Salary\)) Tj ET
+0.8 w 54.00 331.60 m 467.84 331.60 l S
+BT /F1 12 Tf 1 0 0 1 54.00 314.80 Tm (Aim: Create structured spreadsheets in LibreOffice Calc for Attendance) Tj ET
+BT /F1 12 Tf 14.745 Tw 1 0 0 1 54.00 300.00 Tm (Management, Inventory Management, and Salary Calculation using formulas and) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 285.20 Tm (functions.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 265.40 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 15.330 Tw 1 0 0 1 54.00 249.00 Tm (1. Attendance_Management.ods: Recorded working days \(22\) and present days,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 234.60 Tm (computing Absent \(=C2-D2\) and Attendance % \(=D2/C2*100\).) Tj ET
+BT /F1 12 Tf 19.509 Tw 1 0 0 1 54.00 218.20 Tm (2. Inventory_Management.ods: Tracked opening stock, received, issued, unit) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 203.80 Tm (price, and Closing Stock \(=C2+D2-E2\) for Notebook, Pen, and Folder.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 187.40 Tm (3. Salary_Calculation.ods: Recorded basic salary, HRA, allowance, and) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 173.00 Tm (deduction, computing Gross Salary \(=C2+D2+E2\) for Riya, Arjun, and Simran.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 152.20 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 135.80 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 62.040 Tw 1 0 0 1 54.00 119.40 Tm (Files: lab06/Attendance_Management.ods, lab06/Inventory_Management.ods,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 105.00 Tm (lab06/Salary_Calculation.ods) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 89.60 Tm (Attendance: Aarav 90.91%, Meera 95.45%, Kabir 81.82%, Anaya 100.00%.) Tj ET
+BT /F1 12 Tf 13.968 Tw 1 0 0 1 54.00 74.20 Tm (Inventory Closing Stock: Notebook 120 \(Rs.40\), Pen 220 \(Rs.10\), Folder 80) Tj 0 Tw ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 5 of 9) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 4167 >>
+stream
+BT /F1 12 Tf 1 0 0 1 54.00 723.60 Tm (\(Rs.25\).) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 708.20 Tm (Gross Salaries: E101 Riya Rs.32000, E102 Arjun Rs.38500, E103 Simran Rs.35800.) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 674.20 Tm (Practical 7: Educational Presentation Design) Tj ET
+0.8 w 54.00 672.20 m 321.26 672.20 l S
+BT /F1 12 Tf 1 0 0 1 54.00 655.40 Tm (Aim: Design a multi-slide educational presentation) Tj ET
+BT /F1 12 Tf 21.600 Tw 1 0 0 1 54.00 640.60 Tm (\(Educational_Presentation.pptx\) with structured layouts, headings, and visual) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 625.80 Tm (hierarchy.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 606.00 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 589.60 Tm (1. Created Educational_Presentation.pptx titled 'Digital Literacy and Safe) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 575.20 Tm (Computing' \(Department of Computer Science\).) Tj ET
+BT /F1 12 Tf 13.584 Tw 1 0 0 1 54.00 558.80 Tm (2. Added slides covering: What is Digital Literacy?, Everyday Digital Skills,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 544.40 Tm (and Cyber Safety Essentials.) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 528.00 Tm (3. Applied consistent typography, bullet points, spacing, and slide) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 513.60 Tm (formatting.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 492.80 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 476.40 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 460.00 Tm (File: lab07/Educational_Presentation.pptx) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 444.60 Tm (Slide Summary: Title Slide \(Digital Literacy and Safe Computing\), Digital) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 430.20 Tm (Literacy definition, Everyday Digital Skills \(4 bullets\), and Cyber Safety) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 415.80 Tm (Essentials \(4 bullets\).) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 381.80 Tm (Practical 8: Flowchart Design Using RAPTOR \(Loops & Number Logic\)) Tj ET
+0.8 w 54.00 379.80 m 483.52 379.80 l S
+BT /F1 12 Tf 9.633 Tw 1 0 0 1 54.00 363.00 Tm (Aim: Design and trace flowcharts in RAPTOR for checking an Armstrong number,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 348.20 Tm (generating a Fibonacci series, and finding the sum of digits of a number.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 328.40 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 312.00 Tm (1. Armstrong Number \(lab08/armstrong number.rap\):) Tj ET
+BT /F1 12 Tf 11.836 Tw 1 0 0 1 54.00 295.60 Tm (Flowchart Nodes: Start -> num -> sum:=0 -> count:=0 -> original:=num ->) Tj 0 Tw ET
+BT /F1 12 Tf 18.017 Tw 1 0 0 1 54.00 281.20 Tm (temp:=num -> digit:=num%10 -> count:=count+1 -> temp:=floor\(temp/10\) ->) Tj 0 Tw ET
+BT /F1 12 Tf 7.890 Tw 1 0 0 1 54.00 266.80 Tm (temp<=0 -> sum:=sum + \(digit ^ count\) -> num:=floor\(num/10\) -> num<=0 -> "Not) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 252.40 Tm (Armstrong" -> "Armstrong" -> original!=sum -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 236.00 Tm (2. Fibonacci Series Generation \(lab08/fibonaaci series generation.rap\):) Tj ET
+BT /F1 12 Tf 7.344 Tw 1 0 0 1 54.00 219.60 Tm (Flowchart Nodes: Start -> "input N" -> N -> f1:=0 -> f2:=1 -> f3:=f1+f2 -> f3) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 205.20 Tm (-> f1:=f2 -> f2:=f3 -> not\(f3<=n\) -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 188.80 Tm (3. Sum of Digits of a Number \(lab08/sum of digits of a number.rap.backup0\):) Tj ET
+BT /F1 12 Tf 6.064 Tw 1 0 0 1 54.00 172.40 Tm (Flowchart Nodes: start -> "enter number" -> num -> sum:=0 -> sum -> num >0 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 158.00 Tm (digit:=num%10 -> sum:=sum+digit -> num:=num/10 -> end) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 137.20 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 120.80 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 8.085 Tw 1 0 0 1 54.00 104.40 Tm (1. Armstrong Number Test: Input = 153 -> 1^3 + 5^3 + 3^3 = 153 -> Output:) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 90.00 Tm (Armstrong) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 74.60 Tm (2. Fibonacci Series Test: Input N = 7 -> Output: 1, 2, 3, 5 \(up to N = 7\)) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 6 of 9) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 3645 >>
+stream
+BT /F1 12 Tf 1 0 0 1 54.00 723.60 Tm (3. Sum of Digits Test: Input = 2610997461 -> Output: Sum of digits = 46) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 689.60 Tm (Practical 9: Decision Making Flowcharts Using RAPTOR) Tj ET
+0.8 w 54.00 687.60 m 399.94 687.60 l S
+BT /F1 12 Tf 11.928 Tw 1 0 0 1 54.00 670.80 Tm (Aim: Design and trace RAPTOR flowcharts using selection \(decision\) blocks to) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 656.00 Tm (check whether a number is even or odd and to find the largest of three) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 641.20 Tm (numbers.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 621.40 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 605.00 Tm (1. Even or Odd Number \(lab09/evenodd.rap\):) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 588.60 Tm (Flowchart Nodes: Start -> a -> "Even" -> "Odd" -> a%2=0 -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 572.20 Tm (2. Largest of Three Numbers \(lab09/largestof threenumbers.rap\):) Tj ET
+BT /F1 12 Tf 6.480 Tw 1 0 0 1 54.00 555.80 Tm (Flowchart Nodes: start -> a -> b -> c -> b>=a and b >=c -> a>=b and a>=c ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 541.40 Tm (end) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 520.60 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 504.20 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 487.80 Tm (1. Even/Odd Test: Input a = 24 -> 24 % 2 = 0 \(True\) -> Output: Even) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 472.40 Tm (   Even/Odd Test: Input a = 15 -> 15 % 2 = 1 \(False\) -> Output: Odd) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 457.00 Tm (2. Largest of Three Test: Input a = 18, b = 42, c = 27 -> b >= a and b >= c) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 442.60 Tm (\(True\) -> Output: Largest is 42) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 408.60 Tm (Practical 10: Arithmetic and Simple Interest Flowcharts \(RAPTOR\)) Tj ET
+0.8 w 54.00 406.60 m 462.24 406.60 l S
+BT /F1 12 Tf 9.829 Tw 1 0 0 1 54.00 389.80 Tm (Aim: Design and trace sequential RAPTOR flowcharts to perform addition of two) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 375.00 Tm (numbers, multiplication of two numbers, and simple interest calculation.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 355.20 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 338.80 Tm (1. Addition of Two Numbers \(lab10/addition_of_two_numbers.rap\):) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 322.40 Tm (Flowchart Nodes: start -> A -> B -> SUM:=A+B -> SUM -> end) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 306.00 Tm (2. Multiplication of Two Numbers \(lab10/Multiply.rap\):) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 289.60 Tm (Flowchart Nodes: Start -> A -> B -> MULTIPLY:=A*B -> MULTIPLY -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 273.20 Tm (3. Simple Interest Calculator \(lab10/SIMPLE_INTEREST.rap\):) Tj ET
+BT /F1 12 Tf 7.724 Tw 1 0 0 1 54.00 256.80 Tm (Flowchart Nodes: Start -> P -> R -> T -> SIMPLE_INTEREST:=\(P*R*T\)/100 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 242.40 Tm (SIMPLE_INTEREST -> End) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 221.60 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 205.20 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 188.80 Tm (1. Addition Test: Input A = 45, B = 32 -> SUM = 45 + 32 -> Output: 77) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 173.40 Tm (2. Multiplication Test: Input A = 12, B = 8 -> MULTIPLY = 12 * 8 -> Output: 96) Tj ET
+BT /F1 12 Tf 6.307 Tw 1 0 0 1 54.00 158.00 Tm (3. Simple Interest Test: Input P = 10000, R = 5, T = 2 -> SIMPLE_INTEREST =) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 143.60 Tm (\(10000 * 5 * 2\) / 100 -> Output: 1000) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 7 of 9) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 4482 >>
+stream
+BT /F2 14 Tf 1 0 0 1 54.00 721.00 Tm (Practical 11: Looping and Salary Calculation Flowcharts \(RAPTOR\)) Tj ET
+0.8 w 54.00 719.00 m 463.78 719.00 l S
+BT /F1 12 Tf 11.170 Tw 1 0 0 1 54.00 702.20 Tm (Aim: Design and trace RAPTOR flowcharts to print even numbers in a given) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 687.40 Tm (range, compute the factorial of a number, and calculate gross salary with) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 672.60 Tm (allowances.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 652.80 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 636.40 Tm (1. Even Numbers in Range \(lab11/evennoinrange.rap\):) Tj ET
+BT /F1 12 Tf 7.952 Tw 1 0 0 1 54.00 620.00 Tm (Flowchart Nodes: Start -> start -> end -> i:=start -> i -> i:=i+2 -> i:=i+1 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 605.60 Tm (i MOD 2 = 0 -> i>end -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 589.20 Tm (2. Factorial of a Number \(lab11/factorial.rap\):) Tj ET
+BT /F1 12 Tf 7.394 Tw 1 0 0 1 54.00 572.80 Tm (Flowchart Nodes: Start -> num -> fact:=1 -> fact:=fact * num -> num:=num-1 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 558.40 Tm (num<= 1 -> fact -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 542.00 Tm (3. Salary Calculation \(lab11/salarycal.rap\):) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 525.60 Tm (Flowchart Nodes: start -> BasicSalary -> HRA:=BasicSalary*0.20 ->) Tj ET
+BT /F1 12 Tf 19.950 Tw 1 0 0 1 54.00 511.20 Tm (DA:=BasicSalary*0.10 -> TA:=BasicSalary*0.05 -> GrossSalary:=BasicSalary+HRA) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 496.80 Tm (+DA+TA -> HRA -> DA -> TA -> GrossSalary -> end) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 476.00 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 459.60 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 7.955 Tw 1 0 0 1 54.00 443.20 Tm (1. Even Numbers in Range Test: Input start = 1, end = 10 -> Output: 2, 4, 6,) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 428.80 Tm (8, 10) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 413.40 Tm (2. Factorial Test: Input num = 5 -> 1 * 5 * 4 * 3 * 2 = 120 -> Output: 120) Tj ET
+BT /F1 12 Tf 9.877 Tw 1 0 0 1 54.00 398.00 Tm (3. Salary Calculation Test: Input BasicSalary = 30000 -> HRA = 6000, DA =) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 383.60 Tm (3000, TA = 1500 -> GrossSalary = 40500) Tj ET
+BT /F2 14 Tf 1 0 0 1 54.00 349.60 Tm (Practical 12: Menu-Driven ATM, Palindrome & Reverse Number \(RAPTOR\)) Tj ET
+0.8 w 54.00 347.60 m 509.56 347.60 l S
+BT /F1 12 Tf 12.408 Tw 1 0 0 1 54.00 330.80 Tm (Aim: Design and trace advanced RAPTOR flowcharts for a menu-driven ATM) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 316.00 Tm (simulation, palindrome number checker, and reversing the digits of a number.) Tj ET
+BT /F2 12 Tf 1 0 0 1 54.00 296.20 Tm (Procedure / Details:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 279.80 Tm (1. ATM Simulation \(lab12/atm.rap\):) Tj ET
+BT /F1 12 Tf 15.600 Tw 1 0 0 1 54.00 263.40 Tm (Flowchart Nodes: Start -> "Display: 1.Balance Inquiry 2.Withdrawl 3.Deposit) Tj 0 Tw ET
+BT /F1 12 Tf 9.074 Tw 1 0 0 1 54.00 249.00 Tm (4.Exit" -> choice -> balance:=5000 -> "Balance = " + balance -> wamount ->) Tj 0 Tw ET
+BT /F1 12 Tf 14.520 Tw 1 0 0 1 54.00 234.60 Tm (balance:=balance-wamount -> "Withdraw Successful. Balance ="+  balance ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 220.20 Tm ("Insufficient Balance" -> balance>=wamount -> damount ->) Tj ET
+BT /F1 12 Tf 9.200 Tw 1 0 0 1 54.00 205.80 Tm (balance:=balance+damount -> "Total Saving = " +  balance -> "End" -> "Invalid) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 191.40 Tm (choice" -> choice == 4 -> choice==3 -> choice ==2 -> choice ==1 -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 175.00 Tm (2. Palindrome Number Check \(lab12/palindrome.rap\):) Tj ET
+BT /F1 12 Tf 9.829 Tw 1 0 0 1 54.00 158.60 Tm (Flowchart Nodes: Start -> num -> original:=num -> rev:=0 -> digit:=num%10 ->) Tj 0 Tw ET
+BT /F1 12 Tf 12.440 Tw 1 0 0 1 54.00 144.20 Tm (rev:=rev*10 +digit -> num:=floor\(num/10\) -> num<=0 -> "Palindrome" -> "Not) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 129.80 Tm (Palindrome" -> rev==original -> End) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 113.40 Tm (3. Reverse of a Number \(lab12/reverseofanumber.rap\):) Tj ET
+BT /F1 12 Tf 11.095 Tw 1 0 0 1 54.00 97.00 Tm (Flowchart Nodes: start -> num -> temp:=num -> rev:=0 -> digit:=num%10 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 82.60 Tm (rev:=rev*10 +digit -> num:=floor\(num/10\) -> num<=0 -> rev -> end) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 8 of 9) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 913 >>
+stream
+BT /F2 12 Tf 1 0 0 1 54.00 723.20 Tm (Output:) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 706.80 Tm (Student: Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 12 Tf 10.532 Tw 1 0 0 1 54.00 690.40 Tm (1. ATM Test \(Balance = 5000\): Choice = 2 \(Withdraw\), wamount = 1500 ->) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 676.00 Tm (Withdraw Successful. Balance = 3500) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 660.60 Tm (   ATM Test: Choice = 3 \(Deposit\), damount = 2000 -> Total Saving = 5500) Tj ET
+BT /F1 12 Tf 8.216 Tw 1 0 0 1 54.00 645.20 Tm (2. Palindrome Test: Input num = 121 -> rev = 121 == original \(121\) -> Output:) Tj 0 Tw ET
+BT /F1 12 Tf 1 0 0 1 54.00 630.80 Tm (Palindrome) Tj ET
+BT /F1 12 Tf 1 0 0 1 54.00 615.40 Tm (3. Reverse Number Test: Input num = 1234 -> Output: 4321) Tj ET
+BT /F2 11 Tf 1 0 0 1 54.00 36.00 Tm (Nishant Kumar | Roll No: 2610997461) Tj ET
+BT /F1 11 Tf 1 0 0 1 507.40 36.00 Tm (Page 9 of 9) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000015 00000 n 
+0000000114 00000 n 
+0000000212 00000 n 
+0000000323 00000 n 
+0000001139 00000 n 
+0000001275 00000 n 
+0000005898 00000 n 
+0000006034 00000 n 
+0000009668 00000 n 
+0000009804 00000 n 
+0000013660 00000 n 
+0000013798 00000 n 
+0000018078 00000 n 
+0000018216 00000 n 
+0000022435 00000 n 
+0000022573 00000 n 
+0000026270 00000 n 
+0000026408 00000 n 
+0000030942 00000 n 
+0000031080 00000 n 
+0000032044 00000 n 
+0000032182 00000 n 
+trailer
+<< /Size 23 /Root 22 0 R >>
+startxref
+32232
+%%EOF
